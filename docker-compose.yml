@@ -1,5 +1,3 @@
-version: "3.9"
-
 # ============================================================
 # GPS Bus Rio de Janeiro — Infraestrutura de Banco de Dados
 # PostgreSQL 16 + PostGIS 3.4 via Docker Compose
@@ -20,7 +18,7 @@ services:
       TZ: UTC
       PGTZ: UTC
 
-    ports:
+    ports:  
       - "${DB_PORT:-5432}:5432"
 
     volumes:
@@ -92,7 +90,7 @@ services:
       - tools  # Ativo apenas com: docker compose --profile tools up
 
     environment:
-      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@gps.local}
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@gps.com}
       PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:-admin123}
       PGADMIN_CONFIG_SERVER_MODE: "False"
 
