@@ -1,0 +1,132 @@
+# ============================================================
+# GPS Bus Rio de Janeiro — Infraestrutura de Banco de Dados
+# PostgreSQL 16 + PostGIS 3.4 via Docker Compose
+# ============================================================
+
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    container_name: gps_bus_postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: ${DB_USER:-gps_user}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-gps_secure_pass_2024}
+      POSTGRES_DB: ${DB_NAME:-gps_bus_rio}
+      PGDATA: /var/lib/postgresql/data/pgdata
+      # Timezone do servidor = UTC, conversões feitas na aplicação
+      TZ: UTC
+      PGTZ: UTC
+
+    ports:  
+      - "${DB_PORT:-5432}:5432"
+
+    volumes:
+      # Persistência dos dados do PostgreSQL
+      - postgres_data:/var/lib/postgresql/data
+      # Scripts SQL executados na inicialização (ordem alfabética)
+      - ./sql:/docker-entrypoint-initdb.d:ro
+      # Logs do PostgreSQL acessíveis no host
+      - postgres_logs:/var/log/postgresql
+
+    # ────────────────────────────────────────────────────────
+    # Tuning de performance para ingestão de alto volume
+    # Ajuste conforme a RAM disponível no servidor
+    # ────────────────────────────────────────────────────────
+    command: >
+      postgres
+        -c shared_buffers=512MB
+        -c effective_cache_size=2GB
+        -c work_mem=64MB
+        -c maintenance_work_mem=256MB
+        -c checkpoint_completion_target=0.9
+        -c wal_buffers=32MB
+        -c max_wal_size=2GB
+        -c min_wal_size=256MB
+        -c random_page_cost=1.1
+        -c effective_io_concurrency=200
+        -c max_parallel_workers_per_gather=4
+        -c max_parallel_workers=8
+        -c max_worker_processes=8
+        -c wal_level=minimal
+        -c max_wal_senders=0
+        -c synchronous_commit=off
+        -c log_min_duration_statement=2000
+        -c log_checkpoints=on
+        -c log_connections=off
+        -c log_line_prefix='%t [%p] [%d] '
+
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${DB_USER:-gps_user} -d ${DB_NAME:-gps_bus_rio} -q",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+    networks:
+      - gps_network
+
+    # Limites de recursos (ajuste conforme o hardware)
+    deploy:
+      resources:
+        limits:
+          memory: 4G
+        reservations:
+          memory: 1G
+
+  # ────────────────────────────────────────────────────────
+  # pgAdmin 4 — Interface web para administração e visualização
+  # Acesso: http://localhost:5050
+  # ────────────────────────────────────────────────────────
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: gps_bus_pgadmin
+    restart: unless-stopped
+    profiles:
+      - tools  # Ativo apenas com: docker compose --profile tools up
+
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@gps.com}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:-admin123}
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+
+    ports:
+      - "${PGADMIN_PORT:-5050}:80"
+
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+    networks:
+      - gps_network
+
+# ============================================================
+# Volumes persistentes
+# ============================================================
+volumes:
+  postgres_data:
+    driver: local
+    name: gps_bus_postgres_data
+
+  postgres_logs:
+    driver: local
+    name: gps_bus_postgres_logs
+
+  pgadmin_data:
+    driver: local
+    name: gps_bus_pgadmin_data
+
+# ============================================================
+# Rede isolada para os serviços
+# ============================================================
+networks:
+  gps_network:
+    driver: bridge
+    name: gps_bus_network

@@ -1,0 +1,32 @@
+# ============================================================
+# GPS Bus Rio de Janeiro — Dependências Python
+# Python >= 3.10 recomendado
+# ============================================================
+
+# ────────────────────────────────────────────────────────────
+# Banco de dados
+# ────────────────────────────────────────────────────────────
+psycopg2-binary>=2.9.9          # Driver PostgreSQL (binary = sem compilação)
+
+# ────────────────────────────────────────────────────────────
+# Configuração via .env
+# ────────────────────────────────────────────────────────────
+python-dotenv>=1.0.1
+
+# ────────────────────────────────────────────────────────────
+# Interface de terminal (progress bar, formatação rica)
+# ────────────────────────────────────────────────────────────
+rich>=13.7.1                    # Terminal formatado, tabelas, progress bars
+tqdm>=4.66.4                    # Barra de progresso alternativa (opcional)
+
+# ────────────────────────────────────────────────────────────
+# Processamento de dados (opcional — usado para análises)
+# ────────────────────────────────────────────────────────────
+# pandas>=2.2.0                 # Descomente se precisar de análise exploratória
+# geopandas>=0.14.0             # Descomente para análise espacial em Python
+# shapely>=2.0.0                # Geometrias em Python
+
+# ────────────────────────────────────────────────────────────
+# Utilitários
+# ────────────────────────────────────────────────────────────
+click>=8.1.7                    # CLI mais ergonômica que argparse
