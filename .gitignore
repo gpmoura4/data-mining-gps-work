@@ -68,6 +68,7 @@ dataset/
 # ────────────────────────────────────────────────────────────
 .ipynb_checkpoints/
 *.ipynb
+!notebooks/eda_data_quality.ipynb
 
 # ────────────────────────────────────────────────────────────
 # CSV temporários da ingestão

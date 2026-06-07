@@ -324,3 +324,33 @@ WHERE datahora > NOW() - INTERVAL '24 hours'
       )
 ORDER BY dist_metros;
 ```
+
+### Registros de uma linha por tipo de dataset
+
+```sql
+-- Substitua '474' pela linha desejada e ajuste o tipo_arquivo conforme necessário:
+--   'full'         → dataset de teste completo (com timestamps e velocidade)
+--   'sem_resposta' → dataset de teste sem gabarito
+--   'training'     → dataset de treino (somente coordenadas, sem timestamps)
+
+SELECT id, ordem, linha, latitude, longitude, geom,
+       datahora, datahoraenvio, datahoraservidor, velocidade,
+       arquivo_origem, tipo_arquivo, inserted_at
+FROM gps.bus_tracking
+WHERE linha = '474'
+  AND tipo_arquivo = 'full'   -- altere para 'sem_resposta' ou 'training' conforme necessário
+ORDER BY datahoraservidor
+LIMIT 100;
+```
+
+### Registro único por id
+
+```sql
+-- Substitua 123456 pelo id desejado
+SELECT id, ordem, linha, latitude, longitude,
+       ST_AsText(geom)          AS geom_wkt,
+       datahora, datahoraenvio, datahoraservidor,
+       velocidade, arquivo_origem, tipo_arquivo, inserted_at
+FROM gps.bus_tracking
+WHERE id = 123456;
+```

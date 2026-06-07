@@ -20,11 +20,19 @@ rich>=13.7.1                    # Terminal formatado, tabelas, progress bars
 tqdm>=4.66.4                    # Barra de progresso alternativa (opcional)
 
 # ────────────────────────────────────────────────────────────
-# Processamento de dados (opcional — usado para análises)
+# Análise exploratória e notebook EDA (002-eda-data-quality)
 # ────────────────────────────────────────────────────────────
-# pandas>=2.2.0                 # Descomente se precisar de análise exploratória
-# geopandas>=0.14.0             # Descomente para análise espacial em Python
-# shapely>=2.0.0                # Geometrias em Python
+jupyter>=1.1.0                  # Ambiente Jupyter Lab/Notebook
+ipykernel>=6.29.0               # Kernel Python para Jupyter
+pandas>=2.2.0                   # DataFrames para resultado de queries
+numpy>=1.26.0                   # Arrays numéricos (dependência pandas)
+matplotlib>=3.9.0               # Gráficos estáticos (bar, hist, scatter)
+seaborn>=0.13.0                 # Visualizações estatísticas (heatmap, boxplot)
+folium>=0.17.0                  # Mapas interativos Leaflet
+geopandas>=1.0.0                # GeoDataFrames para dados espaciais
+shapely>=2.0.0                  # Geometrias Python (requerido por geopandas)
+sqlalchemy>=2.0.0               # pandas.read_sql() via engine
+nbconvert>=7.16.0               # Exportar notebook para Markdown
 
 # ────────────────────────────────────────────────────────────
 # Utilitários
