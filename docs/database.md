@@ -79,7 +79,15 @@ docker compose ps
 
 ```bash
 docker compose --profile tools up -d
+
+# Confirme que a porta do pgAdmin foi publicada no host:
+docker compose port pgadmin 80   # esperado: 0.0.0.0:5050 (ou PGADMIN_PORT)
 ```
+
+> Se aparecer `address already in use` (ex.: a porta `5050` já usada pelo VS Code ou outro processo),
+> defina uma porta livre em `PGADMIN_PORT` no `.env` e recrie o container:
+> `docker compose --profile tools up -d --force-recreate pgadmin`.
+> Detalhes em [`docs/docker-database.md`](docker-database.md#solução-de-problemas).
 
 ### Parando os serviços
 
@@ -215,9 +223,12 @@ docker compose --profile tools up -d
 
 | Parâmetro | Valor padrão |
 |---|---|
-| URL de acesso | `http://localhost:5050` |
+| URL de acesso | `http://localhost:5050` (ou `PGADMIN_PORT`) |
 | E-mail | `admin@gps.com` |
 | Senha | `admin123` |
+
+> O serviço roda em **modo desktop** (`PGADMIN_CONFIG_SERVER_MODE=False`): não há tela de login —
+> a interface abre direto. E-mail e senha acima são usados apenas internamente pelo pgAdmin.
 
 **Registrando o servidor no pgAdmin:**
 
@@ -353,4 +364,23 @@ SELECT id, ordem, linha, latitude, longitude,
        velocidade, arquivo_origem, tipo_arquivo, inserted_at
 FROM gps.bus_tracking
 WHERE id = 123456;
+```
+
+---
+
+## Regras de Qualidade de Dados
+
+O catálogo de regras de limpeza está em [`docs/cleaning_rules_catalog.md`](cleaning_rules_catalog.md).
+
+Ele define 12 regras formais derivadas exclusivamente do EDA (`eda_data_quality.ipynb`), cada uma
+com evidência quantificada, critério SQL de identificação, ação recomendada e classificação
+(Remover / Manter com ressalva). Este catálogo é a fonte autorizada para a construção da tabela
+`gps_clean` (spec 004).
+
+Scripts de verificação SQL individuais estão em `sql/verify/` (um arquivo por regra, mais
+`00_constants.sql` com os limiares do notebook). Para executar:
+
+```bash
+psql $DATABASE_URL -f sql/verify/r04_desvio_temporal_grave.sql
+# Retorna ~100.114 registros com desvio temporal grave
 ```
