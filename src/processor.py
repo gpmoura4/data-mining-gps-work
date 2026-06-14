@@ -194,6 +194,7 @@ def _to_col(value: Optional[object]) -> str:
 def process_json_file(
     file_path: Path,
     arquivo_relativo: str,
+    tipo_arquivo: str,
 ) -> tuple[StringIO, ProcessingResult]:
     """
     Lê um arquivo JSON de GPS, valida e transforma os registros,
@@ -207,6 +208,10 @@ def process_json_file(
     Args:
         file_path:         Caminho absoluto do arquivo JSON
         arquivo_relativo:  Caminho relativo para usar como ID na pipeline
+        tipo_arquivo:      Rótulo derivado da subpasta de origem (ex.: "treino").
+                           É gravado verbatim na coluna `tipo_arquivo`. A detecção
+                           por conteúdo (`detect_file_type`) é usada apenas para
+                           decidir pular arquivos sem coordenadas.
 
     Returns:
         Tuple (StringIO buffer TSV, ProcessingResult com estatísticas)
@@ -237,15 +242,15 @@ def process_json_file(
         logger.debug(f"Arquivo vazio (lista sem registros): {file_path.name}")
         return buffer, result
 
-    # ── 3. Detecta tipo usando o primeiro registro ───────────
+    # ── 3. Rótulo vem da subpasta; detecção por conteúdo só decide o skip ──
     first_record = raw[0] if isinstance(raw[0], dict) else {}
-    file_type = detect_file_type(file_path.name, first_record)
-    result.file_type = file_type
+    content_type = detect_file_type(file_path.name, first_record)
+    result.file_type = tipo_arquivo  # rótulo armazenado = subpasta de origem
 
-    # Arquivos sem dados espaciais — pular graciosamente
-    if file_type in ("resposta", "sem_coords"):
+    # Arquivos sem dados espaciais — pular graciosamente (validação preservada)
+    if content_type in ("resposta", "sem_coords"):
         logger.debug(
-            f"Pulando arquivo sem coordenadas ({file_type}): {file_path.name}"
+            f"Pulando arquivo sem coordenadas ({content_type}): {file_path.name}"
         )
         result.skipped_records = len(raw)
         return buffer, result
@@ -315,7 +320,7 @@ def process_json_file(
             _to_col(datahoraenvio_ms),
             _to_col(datahoraservidor_ms),
             arquivo_relativo,
-            file_type,
+            tipo_arquivo,
         ])
         result.valid_records += 1
 

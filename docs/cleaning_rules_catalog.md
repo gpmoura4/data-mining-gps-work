@@ -1,8 +1,17 @@
 # Data Cleaning Rules Catalog
 
-**Feature**: 003-data-cleaning-rules | **Dataset**: `gps.bus_tracking`
-**Total records (test set)**: 51,976,464
+**Feature**: 003-data-cleaning-rules | **Re-baseline**: 005-rebaseline-new-data | **Dataset**: `gps.bus_tracking`
+**Total records (full table)**: 174,509,911 — `teste` 17,042,297 · `testes sem resposta` 17,939,519 · `treino` 139,528,095
+**Evidence corpus**: `treino` (139,528,095 records; leakage-safe — FR-005). Universal rules (R-01, R-02, R-03, R-08) are measured over the full table; all temporal rules over `treino`.
 **Source**: `eda_data_quality.ipynb` Seções 4.1–4.12 (R-01–R-12) + `docs/data-audit.md` Seção 6.2 (R-13, amendment)
+
+> **Re-baseline (spec 005, 2026-06-12)**: counts/percentages below were re-measured on the re-ingested
+> dataset (`treino` corpus). Rule logic, criteria, classification, priority, and interactions are
+> **unchanged** (FR-004) — only Evidence figures moved. Two figures shifted enough to flag:
+> **R-03 FORA_BBOX** went 0 → 46,123 (the ingestion bbox differs slightly from the R-03 catalog bbox)
+> and **R-12 TUNEL** went 4.9% → 69.9% (the new dataset samples positions far more sparsely, so the
+> 30–120 s gap criterion now matches most consecutive pairs). Both are recorded as-is; recalibrating
+> the gap-based thresholds (R-09/R-11/R-12) is out of scope here and belongs to a future rule spec.
 
 This catalog is the authoritative source of data quality rules for constructing `gps_clean` (spec 004).
 Rules R-01–R-12 are derived exclusively from EDA evidence (one per noise category, Seções 4.1–4.12).
@@ -52,7 +61,7 @@ All numeric thresholds are sourced from the notebook Seção 0 constants and def
 | **Priority** | 1 (weight: 10) |
 | **Classification** | Remover |
 | **Dataset Scope** | universal |
-| **Evidence** | 0 records (0.000%) — Seção 4.1 |
+| **Evidence** | 0 records (0.000% of full table) — Seção 4.1, re-medido spec 005 |
 | **Verification** | `sql/verify/r01_coord_nula.sql` |
 
 **Description**: Records where latitude or longitude is NULL. These records have no geographic
@@ -80,7 +89,7 @@ re-validation after any ingestion pipeline change.
 | **Priority** | 2 (weight: 10) |
 | **Classification** | Remover |
 | **Dataset Scope** | universal |
-| **Evidence** | 0 records (0.000%) — Seção 4.2 |
+| **Evidence** | 0 records (0.000% of full table) — Seção 4.2, re-medido spec 005 |
 | **Verification** | `sql/verify/r02_lat_zero.sql` |
 
 **Description**: Records where latitude or longitude is exactly zero. Zero coordinates are a
@@ -109,7 +118,7 @@ re-validation after any ingestion pipeline change.
 | **Priority** | 3 (weight: 8) |
 | **Classification** | Remover |
 | **Dataset Scope** | universal |
-| **Evidence** | 0 records (0.000%) — Seção 4.3 |
+| **Evidence** | 46,123 records (0.026% of full table) — Seção 4.3, re-medido spec 005 ⚠️ |
 | **Verification** | `sql/verify/r03_fora_bbox.sql` |
 
 **Description**: Records whose coordinates fall outside the Rio de Janeiro metropolitan bounding box
@@ -127,8 +136,11 @@ OR longitude NOT BETWEEN -43.8 AND -43.1
 
 **Interaction Notes**: None.
 
-**Note**: EDA count = 0 — filtered at ingestion pipeline. Rule retained for auditability and future
-re-validation after any ingestion pipeline change.
+**Note**: ⚠️ **Re-baseline (spec 005)**: count moved from 0 to **46,123** (0.026% of the full table).
+The ingestion pipeline still filters out-of-bbox records, but its bbox is marginally tighter/looser than
+the R-03 catalog bbox (lat −23.1…−22.7, lon −43.8…−43.1), so a small residue now matches this rule.
+The criterion is unchanged (FR-004); reconciling the two bboxes is a future ingestion/rule task.
+Rule retained for auditability and future re-validation after any ingestion pipeline change.
 
 ---
 
@@ -140,7 +152,7 @@ re-validation after any ingestion pipeline change.
 | **Priority** | 6 (weight: 6) |
 | **Classification** | Remover |
 | **Dataset Scope** | test-only |
-| **Evidence** | 100,114 records (0.193%) — Seção 4.4 |
+| **Evidence** | 1,805,416 records (1.294% of treino) — Seção 4.4, re-medido spec 005 |
 | **Verification** | `sql/verify/r04_desvio_temporal_grave.sql` |
 
 **Description**: Records where the absolute difference between the vehicle's on-board clock
@@ -167,7 +179,7 @@ ABS(EXTRACT(EPOCH FROM (datahoraservidor - datahora))) > 3600
 | **Priority** | 9 (weight: 4) |
 | **Classification** | Manter com ressalva |
 | **Dataset Scope** | test-only |
-| **Evidence** | 12,899,857 records (24.819%) — Seção 4.5 |
+| **Evidence** | 40,063,293 records (28.714% of treino) — Seção 4.5, re-medido spec 005 |
 | **Verification** | `sql/verify/r05_fora_janela_operacional.sql` |
 
 **Description**: Records transmitted outside the standard operating window (08:00–22:00 BRT).
@@ -200,7 +212,7 @@ See also: R-06.
 | **Priority** | 10 (weight: 4) |
 | **Classification** | Manter com ressalva |
 | **Dataset Scope** | test-only |
-| **Evidence** | 448 vehicles (10.679% of fleet) — Seção 4.6 |
+| **Evidence** | 1,728 vehicles (41.418% of 4,172-vehicle treino fleet) — Seção 4.6, re-medido spec 005 |
 | **Verification** | `sql/verify/r06_servico_noturno.sql` |
 
 **Description**: Vehicles (identified by `ordem`) where more than 30% of their pings fall outside
@@ -239,7 +251,7 @@ all records of a vehicle classified as noturno. See also: R-05.
 | **Priority** | 8 (weight: 5) |
 | **Classification** | Remover |
 | **Dataset Scope** | test-only |
-| **Evidence** | count pending direct DB query — Seção 4.7 |
+| **Evidence** | count pending direct DB query (self-join too costly over 139.5M; deferred) — Seção 4.7 |
 | **Verification** | `sql/verify/r07_mudanca_linha.sql` |
 
 **Description**: Records belonging to vehicles that change their assigned line (`linha`) more than
@@ -288,7 +300,7 @@ is not supported in PostgreSQL; criterion is fully defined via notebook constant
 | **Priority** | 7 (weight: 6) |
 | **Classification** | Remover |
 | **Dataset Scope** | universal |
-| **Evidence** | 38 records (~0.000%) — Seção 4.8 |
+| **Evidence** | 137 records (~0.000% of full table) — Seção 4.8, re-medido spec 005 |
 | **Verification** | `sql/verify/r08_vel_invalida.sql` |
 
 **Description**: Records where the reported velocity field (`velocidade`) exceeds 120 km/h.
@@ -314,7 +326,7 @@ velocidade > 120
 | **Priority** | 4 (weight: 7) |
 | **Classification** | Remover |
 | **Dataset Scope** | test-only |
-| **Evidence** | 1,250,619 records (2.406%) — Seção 4.9 |
+| **Evidence** | 3,582,270 records (2.567% of treino) — Seção 4.9, re-medido spec 005 |
 | **Verification** | `sql/verify/r09_vel_implicita_impossivel.sql` |
 
 **Description**: Records where the implied velocity to the next ping — calculated from the
@@ -357,7 +369,7 @@ R-09 wins (higher weight = 7 vs 7, lower R-ID tie-break). Both rules produce the
 | **Priority** | 11 (weight: 3) |
 | **Classification** | Manter com ressalva |
 | **Dataset Scope** | test-only |
-| **Evidence** | 2,872,444 records (5.527%) — Seção 4.10 |
+| **Evidence** | 8,144,819 records (5.837% of treino) — Seção 4.10, re-medido spec 005 |
 | **Verification** | `sql/verify/r10_discrepancia_vel.sql` |
 
 **Description**: Records where the absolute difference between the reported velocity
@@ -398,7 +410,7 @@ WHERE ABS(velocidade - vel_implicita_kmh) > 30
 | **Priority** | 5 (weight: 7) |
 | **Classification** | Remover |
 | **Dataset Scope** | test-only |
-| **Evidence** | 42,276 records (0.081%) — Seção 4.11 |
+| **Evidence** | 44,582 records (0.032% of treino) — Seção 4.11, re-medido spec 005 |
 | **Verification** | `sql/verify/r11_salto_geografico.sql` |
 
 **Description**: Records that are the destination of a geographic jump pair: consecutive pings
@@ -444,7 +456,7 @@ See also: R-09, R-12.
 | **Priority** | 12 (weight: 2) |
 | **Classification** | Manter com ressalva |
 | **Dataset Scope** | test-only |
-| **Evidence** | 2,564,817 records (4.936%) — Seção 4.12 |
+| **Evidence** | 97,510,441 records (69.886% of treino) — Seção 4.12, re-medido spec 005 ⚠️ |
 | **Verification** | `sql/verify/r12_tunel.sql` |
 
 **Description**: Records that follow a GPS signal gap of 30–120 seconds with a plausible implied
@@ -479,6 +491,13 @@ continuous trajectory interpolation. The gap represents an underground segment, 
 spatial jump co-occurs with this tunnel pattern, reclassify the record from Remover to
 Manter com ressalva. See also: R-11.
 
+**Note**: ⚠️ **Re-baseline (spec 005)**: count moved from 2,564,817 (4.9%) to **97,510,441 (69.886% of
+treino)**. The criterion (30–120 s gap with plausible implied speed) is unchanged (FR-004). The jump
+reflects the new dataset's **sparser temporal sampling**: most consecutive pings are now 30–120 s
+apart, so the gap window that once isolated tunnel exits now matches the bulk of normal pings. At this
+prevalence the rule no longer discriminates tunnels — the gap thresholds (shared with R-09/R-11) need
+recalibration for the new sampling cadence, which is a future rule spec, out of scope here.
+
 ---
 
 ### R-13 — GARAGEM
@@ -489,7 +508,7 @@ Manter com ressalva. See also: R-11.
 | **Priority** | 9 (weight: 5 — assigned by amendment; see note) |
 | **Classification** | Remover |
 | **Dataset Scope** | test-only |
-| **Evidence** | 2,303,296 records (4.431%) — direct DB query 2026-06-11 |
+| **Evidence** | 10,727,632 records (7.689% of treino) — direct DB query, re-medido spec 005 (2026-06-12) |
 | **Verification** | `sql/verify/r13_garagem.sql` |
 
 **Description**: Records belonging to a **prolonged stationary session** that occurs predominantly
@@ -545,8 +564,8 @@ night service is moving, so it does not match. See also: R-05, R-06.
 
 **Note**: This rule is a **catalog amendment** — it is not one of the 12 EDA noise categories
 (Seções 4.1–4.12) that scoped spec 003 (FR-001). Its evidence comes from `docs/data-audit.md`
-Seção 6.2 plus a direct DB query against `gps.bus_tracking` (55,086,298 rows total; 51,976,464
-test rows) executed 2026-06-11. The priority weight 5 is assigned by this amendment, not derived
+Seção 6.2 plus a direct DB query against `gps.bus_tracking` (174,509,911 rows total; 139,528,095
+`treino` rows) executed 2026-06-12 (re-baseline spec 005). The priority weight 5 is assigned by this amendment, not derived
 from the notebook `NOISE_WEIGHTS` (which has no garage entry).
 
 ---

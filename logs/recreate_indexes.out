@@ -1,0 +1,20 @@
+SET
+SET
+Timing is on.
+CREATE INDEX
+Time: 268100.297 ms (04:28.100)
+CREATE INDEX
+Time: 95605.123 ms (01:35.605)
+CREATE INDEX
+Time: 146138.511 ms (02:26.139)
+CREATE INDEX
+Time: 238696.818 ms (03:58.697)
+CREATE INDEX
+Time: 144333.216 ms (02:24.333)
+CREATE INDEX
+Time: 247292.233 ms (04:07.292)
+CREATE INDEX
+Time: 266311.793 ms (04:26.312)
+ERROR:  could not extend file "base/16384/27008.5": No space left on device
+HINT:  Check free disk space.
+Time: 1151988.329 ms (19:11.988)

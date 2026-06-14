@@ -13,7 +13,7 @@ WITH changes AS (
     LAG(linha) OVER w AS prev_linha,
     datahoraservidor - (INTERVAL '1 hour' * :MUDANCA_LINHA_JANELA_H) AS window_start
   FROM gps.bus_tracking
-  WHERE tipo_arquivo IN ('full', 'sem_resposta')
+  WHERE tipo_arquivo IN (:DATASET_TEMPORAL)
   WINDOW w AS (PARTITION BY ordem ORDER BY datahoraservidor)
 ),
 change_counts AS (

@@ -1,5 +1,12 @@
 # Fluxo de Limpeza de Dados — GPS Bus Rio de Janeiro
 
+> ✅ **Re-baseline aplicado (spec 005)**: os scripts `sql/verify/r*.sql` foram re-apontados para o
+> novo corpus via o filtro centralizado `:DATASET_TEMPORAL` (= `treino`) em `sql/verify/00_constants.sql`
+> — sem referência aos rótulos antigos `full`/`sem_resposta`. As **contagens de evidência** do catálogo
+> foram **re-medidas** sobre o dataset reingerido (174.509.911 linhas; corpus `treino` = 139.528.095) e o
+> EDA (`eda_data_quality.ipynb`) re-executado. A lógica/critério das regras não mudou. Duas evidências
+> ficaram anômalas e sinalizadas no catálogo (R-03 FORA_BBOX e R-12 TUNEL — ver notas das regras).
+
 **O que existe agora** | **O que vem depois (spec 004)**
 
 ---

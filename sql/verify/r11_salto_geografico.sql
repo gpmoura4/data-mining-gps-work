@@ -14,13 +14,13 @@ WITH seq AS (
       datahoraservidor - LAG(datahoraservidor) OVER w
     )) AS dt_s
   FROM gps.bus_tracking
-  WHERE tipo_arquivo IN ('full', 'sem_resposta')
+  WHERE tipo_arquivo IN (:DATASET_TEMPORAL)
   WINDOW w AS (PARTITION BY ordem ORDER BY datahoraservidor)
 )
 SELECT
     'R-11 SALTO_GEOGRAFICO' AS rule,
     COUNT(*) AS count,
-    '~42276 expected' AS expected
+    '~44582 expected (spec 005, treino)' AS expected
 FROM seq
 WHERE dist_m > :SALTO_DIST_M
   AND dt_s > 0

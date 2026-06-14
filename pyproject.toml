@@ -22,3 +22,8 @@ dependencies = [
     "sqlalchemy>=2.0.0",
     "tqdm>=4.66.4",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]

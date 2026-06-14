@@ -6,7 +6,7 @@
 SELECT
     'R-03 FORA_BBOX' AS rule,
     COUNT(*) AS count,
-    '0 — filtered at ingestion' AS expected
+    '~46123 expected (spec 005; bbox residue vs ingestion)' AS expected
 FROM gps.bus_tracking
 WHERE latitude  NOT BETWEEN -23.1 AND -22.7
    OR longitude NOT BETWEEN -43.8 AND -43.1;

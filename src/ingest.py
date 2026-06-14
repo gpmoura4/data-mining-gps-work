@@ -43,7 +43,7 @@ from rich.progress import (
 # Adiciona src/ ao path para imports relativos funcionarem
 sys.path.insert(0, str(Path(__file__).parent))
 
-from config import db_config, ingest_config
+from config import TIPO_ARQUIVO_LABELS, db_config, ingest_config
 from db import DatabaseManager
 from logger_setup import console, setup_logger
 from processor import ProcessingResult, process_json_file
@@ -100,6 +100,43 @@ def discover_files(
         f"{skipped_filter} pelo filtro de texto)"
     )
     return filtered
+
+
+# ============================================================
+# Derivação de tipo_arquivo a partir da subpasta de origem
+# ============================================================
+def derive_tipo_arquivo(file_path: Path, dataset_dir: Path) -> str:
+    """
+    Deriva o rótulo `tipo_arquivo` a partir da subpasta de TOPO do arquivo.
+
+    Ex.: ``<dataset>/treino/2024-04-25/00.json`` → ``"treino"``.
+    O rótulo é o nome EXATO da subpasta (espaços/acentos preservados), e é
+    independente da profundidade das subpastas de dia.
+
+    Raises:
+        ValueError: se o arquivo não estiver sob uma das subpastas válidas
+                    (``config.TIPO_ARQUIVO_LABELS``) ou estiver solto na raiz.
+    """
+    try:
+        relative = file_path.relative_to(dataset_dir)
+    except ValueError as exc:
+        raise ValueError(
+            f"Arquivo fora do dataset_dir {dataset_dir}: {file_path}"
+        ) from exc
+
+    if len(relative.parts) < 2:
+        raise ValueError(
+            f"Arquivo sem subpasta de tipo "
+            f"(esperado <dataset>/<tipo>/.../*.json): {file_path}"
+        )
+
+    label = relative.parts[0]
+    if label not in TIPO_ARQUIVO_LABELS:
+        raise ValueError(
+            f"Subpasta de tipo desconhecida {label!r} para {file_path}; "
+            f"esperado um de {TIPO_ARQUIVO_LABELS}"
+        )
+    return label
 
 
 # ============================================================
@@ -189,6 +226,7 @@ def print_summary(
 def process_single_file(
     file_path: Path,
     arquivo_relativo: str,
+    tipo_arquivo: str,
     db_manager: DatabaseManager,
     conn,
     dry_run: bool,
@@ -213,7 +251,7 @@ def process_single_file(
         return ProcessingResult(file_path=file_path, file_type="skipped"), 0
 
     # ── Processamento JSON → TSV ─────────────────────────────
-    buffer, result = process_json_file(file_path, arquivo_relativo)
+    buffer, result = process_json_file(file_path, arquivo_relativo, tipo_arquivo)
     result.elapsed_ms = int((time.monotonic() - t0) * 1000)
 
     inserted_count = 0
@@ -269,8 +307,13 @@ def run_pipeline(
     dry_run: bool,
     force: bool,
     file_filter: Optional[str],
-) -> None:
-    """Orquestra o processamento completo de todos os arquivos."""
+) -> int:
+    """
+    Orquestra o processamento completo de todos os arquivos.
+
+    Returns:
+        Número de arquivos pulados por subpasta de tipo inválida (0 = tudo ok).
+    """
 
     skip_prefixes = ingest_config.skip_file_prefixes
     skip_processed = ingest_config.skip_processed and not force
@@ -283,7 +326,7 @@ def run_pipeline(
             f"Nenhum arquivo JSON encontrado em {dataset_dir} "
             f"(prefixos pulados: {skip_prefixes})"
         )
-        return
+        return 0
 
     print_banner(dataset_dir, len(files), dry_run)
 
@@ -298,6 +341,7 @@ def run_pipeline(
 
     results: list[ProcessingResult] = []
     total_inserted = 0
+    invalid_folder_count = 0
     t_start = time.monotonic()
 
     # ── Progress bar ─────────────────────────────────────────
@@ -317,7 +361,7 @@ def run_pipeline(
 
     def _run_with_connection(conn) -> None:
         """Inner loop — recebe conn real ou None (dry-run)."""
-        nonlocal total_inserted
+        nonlocal total_inserted, invalid_folder_count
 
         if conn is not None:
             db_manager.set_session_performance_params(conn)
@@ -339,6 +383,15 @@ def run_pipeline(
                 except ValueError:
                     arquivo_relativo = file_path.name
 
+                # Rótulo tipo_arquivo derivado da subpasta de topo
+                try:
+                    tipo_arquivo = derive_tipo_arquivo(file_path, dataset_dir)
+                except ValueError as exc:
+                    invalid_folder_count += 1
+                    logger.error(f"Pulando arquivo com subpasta inválida: {exc}")
+                    progress.update(task_id, advance=1)
+                    continue
+
                 # Atualiza descrição com arquivo atual
                 short_name = file_path.name[:45]
                 progress.update(
@@ -350,6 +403,7 @@ def run_pipeline(
                 result, inserted = process_single_file(
                     file_path=file_path,
                     arquivo_relativo=arquivo_relativo,
+                    tipo_arquivo=tipo_arquivo,
                     db_manager=db_manager,
                     conn=conn,
                     dry_run=dry_run,
@@ -413,6 +467,14 @@ def run_pipeline(
             f"registros seriam inseridos\n"
         )
 
+    if invalid_folder_count:
+        logger.error(
+            f"{invalid_folder_count} arquivo(s) pulado(s) por subpasta de tipo inválida "
+            f"(esperado um de {TIPO_ARQUIVO_LABELS})"
+        )
+
+    return invalid_folder_count
+
 
 # ============================================================
 # CLI via Click
@@ -465,7 +527,7 @@ def main(
     db_manager = DatabaseManager(db_config)
 
     try:
-        run_pipeline(
+        invalid_folder_count = run_pipeline(
             dataset_dir=resolved_dir,
             db_manager=db_manager,
             dry_run=dry_run,
@@ -478,6 +540,10 @@ def main(
     except Exception as exc:
         logger.critical(f"Erro fatal na pipeline: {exc}", exc_info=True)
         console.print(f"\n[bold red]ERRO FATAL: {exc}[/bold red]")
+        sys.exit(1)
+
+    # Erro de dados (subpastas inválidas) → exit code 1
+    if invalid_folder_count:
         sys.exit(1)
 
 

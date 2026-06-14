@@ -68,8 +68,8 @@ CREATE TABLE IF NOT EXISTS gps.bus_tracking (
 
     -- Metadados de ingestão
     arquivo_origem      VARCHAR(512)  NOT NULL,  -- Caminho relativo do arquivo fonte
-    tipo_arquivo        VARCHAR(20)   NOT NULL    -- 'full', 'training', 'sem_resposta'
-                        CONSTRAINT chk_tipo CHECK (tipo_arquivo IN ('full', 'training', 'sem_resposta')),
+    tipo_arquivo        VARCHAR(20)   NOT NULL    -- 'teste', 'testes sem resposta', 'treino'
+                        CONSTRAINT chk_tipo CHECK (tipo_arquivo IN ('teste', 'testes sem resposta', 'treino')),
     inserted_at         TIMESTAMPTZ  DEFAULT NOW() NOT NULL,
 
     -- PK composta com partição (exigência do PostgreSQL para tabelas particionadas)
@@ -86,7 +86,7 @@ COMMENT ON COLUMN gps.bus_tracking.geom IS 'Ponto geoespacial em WGS84 (EPSG:432
 COMMENT ON COLUMN gps.bus_tracking.datahora IS 'Timestamp da leitura GPS — convertido de Unix Epoch ms';
 COMMENT ON COLUMN gps.bus_tracking.velocidade IS 'Velocidade instantânea em km/h reportada pelo veículo';
 COMMENT ON COLUMN gps.bus_tracking.arquivo_origem IS 'Caminho relativo do arquivo JSON de origem';
-COMMENT ON COLUMN gps.bus_tracking.tipo_arquivo IS 'Classificação do arquivo: full=completo, training=sem timestamp, sem_resposta=sem label';
+COMMENT ON COLUMN gps.bus_tracking.tipo_arquivo IS 'Rótulo derivado da subpasta de origem do dataset: teste | testes sem resposta | treino';
 
 -- ============================================================
 -- PARTIÇÕES MENSAIS

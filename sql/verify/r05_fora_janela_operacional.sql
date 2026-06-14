@@ -6,8 +6,8 @@
 SELECT
     'R-05 FORA_JANELA_OPERACIONAL' AS rule,
     COUNT(*) AS count,
-    '~12899857 expected (includes noturno vehicles)' AS expected
+    '~40063293 expected (spec 005, treino; includes noturno vehicles)' AS expected
 FROM gps.bus_tracking
-WHERE tipo_arquivo IN ('full', 'sem_resposta')
+WHERE tipo_arquivo IN (:DATASET_TEMPORAL)
   AND EXTRACT(HOUR FROM datahoraservidor AT TIME ZONE 'America/Sao_Paulo')
       NOT BETWEEN :HORA_INICIO_OP AND (:HORA_FIM_OP - 1);

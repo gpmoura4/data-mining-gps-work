@@ -60,6 +60,16 @@ class DatabaseConfig:
 
 
 # ============================================================
+# Domínio de rótulos de tipo_arquivo
+# ============================================================
+# Fonte autoritativa dos rótulos de `tipo_arquivo`, derivados da subpasta de
+# origem do dataset. Compartilhado pela derivação por pasta (ingest.derive_tipo_arquivo)
+# e pela constraint chk_tipo (migrations/0001_relabel_tipo_arquivo.sql e sql/02_schema.sql).
+# Mantido sem "magic strings" espalhadas pelo código.
+TIPO_ARQUIVO_LABELS: tuple[str, ...] = ("teste", "testes sem resposta", "treino")
+
+
+# ============================================================
 # Configuração da Pipeline de Ingestão
 # ============================================================
 @dataclass(frozen=True)

@@ -27,7 +27,7 @@ WITH posicoes AS (
     (EXTRACT(HOUR FROM datahoraservidor AT TIME ZONE 'America/Sao_Paulo')
        NOT BETWEEN :HORA_INICIO_OP AND :HORA_FIM_OP - 1) AS off_window
   FROM gps.bus_tracking
-  WHERE tipo_arquivo IN ('full', 'sem_resposta')
+  WHERE tipo_arquivo IN (:DATASET_TEMPORAL)
     AND datahoraservidor IS NOT NULL
     AND geom IS NOT NULL
   WINDOW w AS (PARTITION BY ordem ORDER BY datahoraservidor)
@@ -56,5 +56,5 @@ marcados AS (
 SELECT
     'R-13 GARAGEM' AS rule,
     COUNT(*) AS count,
-    '~2303296 expected' AS expected
+    '~10727632 expected (spec 005, treino)' AS expected
 FROM marcados;

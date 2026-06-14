@@ -16,12 +16,12 @@ WITH seq AS (
       )), 0
     ) * 3.6 AS vel_implicita_kmh
   FROM gps.bus_tracking
-  WHERE tipo_arquivo IN ('full', 'sem_resposta')
+  WHERE tipo_arquivo IN (:DATASET_TEMPORAL)
   WINDOW w AS (PARTITION BY ordem ORDER BY datahoraservidor)
 )
 SELECT
     'R-10 DISCREPANCIA_VEL' AS rule,
     COUNT(*) AS count,
-    '~2872444 expected' AS expected
+    '~8144819 expected (spec 005, treino)' AS expected
 FROM seq
 WHERE ABS(velocidade - vel_implicita_kmh) > :DISCREPANCIA_VEL_KMH;

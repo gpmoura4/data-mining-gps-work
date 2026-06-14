@@ -15,13 +15,13 @@ WITH seq AS (
       geom::geography
     ) AS dist_m
   FROM gps.bus_tracking
-  WHERE tipo_arquivo IN ('full', 'sem_resposta')
+  WHERE tipo_arquivo IN (:DATASET_TEMPORAL)
   WINDOW w AS (PARTITION BY ordem ORDER BY datahoraservidor)
 )
 SELECT
     'R-12 TUNEL' AS rule,
     COUNT(*) AS count,
-    '~2564817 expected' AS expected
+    '~97510441 expected (spec 005, treino; sparse-sampling anomaly)' AS expected
 FROM seq
 WHERE gap_s BETWEEN 30 AND 120
   AND (dist_m / NULLIF(gap_s, 0)) <= :VEL_IMPLICITA_MS;

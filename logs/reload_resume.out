@@ -1,0 +1,1251 @@
+[13:21:51] INFO     Arquivos descobertos: 498 processáveis (18 pulados por      
+                    prefixo, 0 pelo filtro de texto)                            
+╔═════════════════════════════════════════════╗
+║ GPS Bus Rio de Janeiro                      ║
+║ Pipeline de Ingestão PostgreSQL + PostGIS   ║
+║                                             ║
+║ Dataset:  dataset                           ║
+║ Arquivos: 498                               ║
+║ Banco:    localhost:5432/gps_bus_rio        ║
+║ Modo:     [bold green]PRODUÇÃO[/bold green] ║
+║ Início:   2026-06-12 13:21:51               ║
+╚═════════════════════════════════════════════╝
+
+           INFO     [  1/498] | 2024-05-11_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (2ms)                                         
+           INFO     [  2/498] | 2024-05-11_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [  3/498] | 2024-05-11_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [  4/498] | 2024-05-11_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [  5/498] | 2024-05-11_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [  6/498] | 2024-05-11_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [  7/498] | 2024-05-11_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [  8/498] | 2024-05-11_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [  9/498] | treino-2024-05-11_08.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 10/498] | treino-2024-05-11_13.json | tipo=teste |        
+                    válidos=0 | inseridos=0 | (120ms)                           
+           INFO     [ 11/498] | treino-2024-05-11_18.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 12/498] | treino-2024-05-11_23.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 13/498] | 2024-05-12_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 14/498] | 2024-05-12_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 15/498] | 2024-05-12_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 16/498] | 2024-05-12_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 17/498] | 2024-05-12_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 18/498] | 2024-05-12_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 19/498] | treino-2024-05-12_09.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 20/498] | treino-2024-05-12_14.json | tipo=teste |        
+                    válidos=0 | inseridos=0 | (77ms)                            
+           INFO     [ 21/498] | treino-2024-05-12_19.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 22/498] | 2024-05-13_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 23/498] | 2024-05-13_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 24/498] | 2024-05-13_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 25/498] | 2024-05-13_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 26/498] | 2024-05-13_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 27/498] | 2024-05-13_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 28/498] | 2024-05-13_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 29/498] | 2024-05-13_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 30/498] | treino-2024-05-13_08.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 31/498] | treino-2024-05-13_13.json | tipo=teste |        
+                    válidos=0 | inseridos=0 | (137ms)                           
+           INFO     [ 32/498] | treino-2024-05-13_18.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 33/498] | treino-2024-05-13_23.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 34/498] | 2024-05-14_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 35/498] | 2024-05-14_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 36/498] | 2024-05-14_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 37/498] | 2024-05-14_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 38/498] | 2024-05-14_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 39/498] | 2024-05-14_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 40/498] | treino-2024-05-14_09.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 41/498] | treino-2024-05-14_14.json | tipo=teste |        
+                    válidos=0 | inseridos=0 | (133ms)                           
+           INFO     [ 42/498] | treino-2024-05-14_19.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 43/498] | 2024-05-15_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 44/498] | 2024-05-15_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 45/498] | 2024-05-15_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 46/498] | 2024-05-15_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 47/498] | 2024-05-15_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 48/498] | 2024-05-15_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 49/498] | 2024-05-15_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 50/498] | 2024-05-15_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 51/498] | treino-2024-05-15_08.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 52/498] | treino-2024-05-15_13.json | tipo=teste |        
+                    válidos=0 | inseridos=0 | (146ms)                           
+           INFO     [ 53/498] | treino-2024-05-15_18.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 54/498] | treino-2024-05-15_23.json | tipo=skipped |      
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 55/498] | 2024-05-16_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 56/498] | 2024-05-16_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 57/498] | 2024-05-16_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 58/498] | 2024-05-16_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 59/498] | 2024-05-16_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 60/498] | 2024-05-16_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 61/498] | 2024-05-16_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 62/498] | 2024-05-16_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+[13:21:52] INFO     [ 63/498] | teste-2024-05-16_08.json | tipo=testes sem      
+                    resposta | válidos=0 | inseridos=0 | (133ms)                
+           INFO     [ 64/498] | teste-2024-05-16_12.json | tipo=skipped |       
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 65/498] | teste-2024-05-16_16.json | tipo=testes sem      
+                    resposta | válidos=0 | inseridos=0 | (128ms)                
+           INFO     [ 66/498] | teste-2024-05-16_20.json | tipo=skipped |       
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 67/498] | 2024-05-17_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 68/498] | 2024-05-17_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 69/498] | 2024-05-17_09.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 70/498] | 2024-05-17_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 71/498] | 2024-05-17_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 72/498] | 2024-05-17_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 73/498] | 2024-05-17_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 74/498] | 2024-05-17_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 75/498] | teste-2024-05-17_07.json | tipo=testes sem      
+                    resposta | válidos=0 | inseridos=0 | (117ms)                
+           INFO     [ 76/498] | teste-2024-05-17_11.json | tipo=skipped |       
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 77/498] | teste-2024-05-17_15.json | tipo=testes sem      
+                    resposta | válidos=0 | inseridos=0 | (130ms)                
+           INFO     [ 78/498] | teste-2024-05-17_19.json | tipo=skipped |       
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 79/498] | 2024-05-18_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 80/498] | 2024-05-18_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 81/498] | 2024-05-18_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 82/498] | 2024-05-18_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 83/498] | 2024-05-18_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 84/498] | 2024-05-18_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 85/498] | 2024-05-18_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 86/498] | 2024-05-18_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 87/498] | teste-2024-05-18_08.json | tipo=skipped |       
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 88/498] | teste-2024-05-18_12.json | tipo=testes sem      
+                    resposta | válidos=0 | inseridos=0 | (97ms)                 
+           INFO     [ 89/498] | teste-2024-05-18_16.json | tipo=skipped |       
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [ 90/498] | teste-2024-05-18_20.json | tipo=testes sem      
+                    resposta | válidos=0 | inseridos=0 | (89ms)                 
+           INFO     [ 91/498] | 2024-05-19_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 92/498] | 2024-05-19_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 93/498] | 2024-05-19_09.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 94/498] | 2024-05-19_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 95/498] | 2024-05-19_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 96/498] | 2024-05-19_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 97/498] | 2024-05-19_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 98/498] | 2024-05-19_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [ 99/498] | teste-2024-05-19_07.json | tipo=skipped |       
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [100/498] | teste-2024-05-19_11.json | tipo=testes sem      
+                    resposta | válidos=0 | inseridos=0 | (70ms)                 
+           INFO     [101/498] | teste-2024-05-19_15.json | tipo=skipped |       
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [102/498] | teste-2024-05-19_19.json | tipo=testes sem      
+                    resposta | válidos=0 | inseridos=0 | (65ms)                 
+           INFO     [103/498] | 2024-05-20_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [104/498] | 2024-05-20_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [105/498] | 2024-05-20_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [106/498] | 2024-05-20_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [107/498] | 2024-05-20_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [108/498] | 2024-05-20_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [109/498] | 2024-05-20_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [110/498] | 2024-05-20_20.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+[13:21:53] INFO     [111/498] | teste-2024-05-20_09.json | tipo=testes sem      
+                    resposta | válidos=0 | inseridos=0 | (132ms)                
+           INFO     [112/498] | teste-2024-05-20_13.json | tipo=skipped |       
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [113/498] | teste-2024-05-20_17.json | tipo=testes sem      
+                    resposta | válidos=0 | inseridos=0 | (129ms)                
+           INFO     [114/498] | teste-2024-05-20_21.json | tipo=skipped |       
+                    válidos=0 | inseridos=0 | (0ms)                             
+           INFO     [115/498] | 2024-04-25_00.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [116/498] | 2024-04-25_01.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [117/498] | 2024-04-25_02.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [118/498] | 2024-04-25_03.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [119/498] | 2024-04-25_04.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [120/498] | 2024-04-25_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [121/498] | 2024-04-25_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [122/498] | 2024-04-25_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [123/498] | 2024-04-25_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [124/498] | 2024-04-25_09.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [125/498] | 2024-04-25_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [126/498] | 2024-04-25_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [127/498] | 2024-04-25_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [128/498] | 2024-04-25_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [129/498] | 2024-04-25_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [130/498] | 2024-04-25_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [131/498] | 2024-04-25_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [132/498] | 2024-04-25_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [133/498] | 2024-04-25_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [134/498] | 2024-04-25_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [135/498] | 2024-04-25_20.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [136/498] | 2024-04-25_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [137/498] | 2024-04-25_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [138/498] | 2024-04-25_23.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [139/498] | 2024-04-26_00.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [140/498] | 2024-04-26_01.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [141/498] | 2024-04-26_02.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [142/498] | 2024-04-26_03.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [143/498] | 2024-04-26_04.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [144/498] | 2024-04-26_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [145/498] | 2024-04-26_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [146/498] | 2024-04-26_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [147/498] | 2024-04-26_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [148/498] | 2024-04-26_09.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [149/498] | 2024-04-26_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [150/498] | 2024-04-26_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [151/498] | 2024-04-26_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [152/498] | 2024-04-26_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [153/498] | 2024-04-26_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [154/498] | 2024-04-26_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [155/498] | 2024-04-26_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [156/498] | 2024-04-26_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [157/498] | 2024-04-26_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [158/498] | 2024-04-26_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [159/498] | 2024-04-26_20.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [160/498] | 2024-04-26_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [161/498] | 2024-04-26_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [162/498] | 2024-04-26_23.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [163/498] | 2024-04-27_00.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [164/498] | 2024-04-27_01.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [165/498] | 2024-04-27_02.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [166/498] | 2024-04-27_03.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [167/498] | 2024-04-27_04.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [168/498] | 2024-04-27_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [169/498] | 2024-04-27_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [170/498] | 2024-04-27_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [171/498] | 2024-04-27_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [172/498] | 2024-04-27_09.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [173/498] | 2024-04-27_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [174/498] | 2024-04-27_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [175/498] | 2024-04-27_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [176/498] | 2024-04-27_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [177/498] | 2024-04-27_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [178/498] | 2024-04-27_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [179/498] | 2024-04-27_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [180/498] | 2024-04-27_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [181/498] | 2024-04-27_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [182/498] | 2024-04-27_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [183/498] | 2024-04-27_20.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [184/498] | 2024-04-27_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [185/498] | 2024-04-27_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [186/498] | 2024-04-27_23.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [187/498] | 2024-04-28_00.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [188/498] | 2024-04-28_01.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [189/498] | 2024-04-28_02.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [190/498] | 2024-04-28_03.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [191/498] | 2024-04-28_04.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [192/498] | 2024-04-28_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [193/498] | 2024-04-28_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [194/498] | 2024-04-28_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [195/498] | 2024-04-28_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [196/498] | 2024-04-28_09.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [197/498] | 2024-04-28_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [198/498] | 2024-04-28_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [199/498] | 2024-04-28_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [200/498] | 2024-04-28_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [201/498] | 2024-04-28_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [202/498] | 2024-04-28_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [203/498] | 2024-04-28_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [204/498] | 2024-04-28_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [205/498] | 2024-04-28_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [206/498] | 2024-04-28_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [207/498] | 2024-04-28_20.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [208/498] | 2024-04-28_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [209/498] | 2024-04-28_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [210/498] | 2024-04-28_23.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [211/498] | 2024-04-29_00.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [212/498] | 2024-04-29_01.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [213/498] | 2024-04-29_02.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [214/498] | 2024-04-29_03.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [215/498] | 2024-04-29_04.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [216/498] | 2024-04-29_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [217/498] | 2024-04-29_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [218/498] | 2024-04-29_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [219/498] | 2024-04-29_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [220/498] | 2024-04-29_09.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [221/498] | 2024-04-29_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [222/498] | 2024-04-29_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [223/498] | 2024-04-29_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [224/498] | 2024-04-29_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [225/498] | 2024-04-29_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [226/498] | 2024-04-29_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [227/498] | 2024-04-29_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [228/498] | 2024-04-29_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [229/498] | 2024-04-29_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [230/498] | 2024-04-29_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [231/498] | 2024-04-29_20.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [232/498] | 2024-04-29_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [233/498] | 2024-04-29_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [234/498] | 2024-04-29_23.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [235/498] | 2024-04-30_00.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [236/498] | 2024-04-30_01.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [237/498] | 2024-04-30_02.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [238/498] | 2024-04-30_03.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [239/498] | 2024-04-30_04.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [240/498] | 2024-04-30_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [241/498] | 2024-04-30_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [242/498] | 2024-04-30_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [243/498] | 2024-04-30_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [244/498] | 2024-04-30_09.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [245/498] | 2024-04-30_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [246/498] | 2024-04-30_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [247/498] | 2024-04-30_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [248/498] | 2024-04-30_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [249/498] | 2024-04-30_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [250/498] | 2024-04-30_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [251/498] | 2024-04-30_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [252/498] | 2024-04-30_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [253/498] | 2024-04-30_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [254/498] | 2024-04-30_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [255/498] | 2024-04-30_20.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [256/498] | 2024-04-30_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [257/498] | 2024-04-30_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [258/498] | 2024-04-30_23.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [259/498] | 2024-05-01_00.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [260/498] | 2024-05-01_01.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [261/498] | 2024-05-01_02.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [262/498] | 2024-05-01_03.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [263/498] | 2024-05-01_04.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [264/498] | 2024-05-01_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [265/498] | 2024-05-01_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [266/498] | 2024-05-01_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [267/498] | 2024-05-01_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [268/498] | 2024-05-01_09.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [269/498] | 2024-05-01_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [270/498] | 2024-05-01_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [271/498] | 2024-05-01_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [272/498] | 2024-05-01_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [273/498] | 2024-05-01_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [274/498] | 2024-05-01_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [275/498] | 2024-05-01_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [276/498] | 2024-05-01_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [277/498] | 2024-05-01_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [278/498] | 2024-05-01_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [279/498] | 2024-05-01_20.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [280/498] | 2024-05-01_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [281/498] | 2024-05-01_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [282/498] | 2024-05-01_23.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [283/498] | 2024-05-02_00.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [284/498] | 2024-05-02_01.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [285/498] | 2024-05-02_02.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [286/498] | 2024-05-02_03.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [287/498] | 2024-05-02_04.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [288/498] | 2024-05-02_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [289/498] | 2024-05-02_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [290/498] | 2024-05-02_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [291/498] | 2024-05-02_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [292/498] | 2024-05-02_09.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [293/498] | 2024-05-02_10.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [294/498] | 2024-05-02_11.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [295/498] | 2024-05-02_12.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [296/498] | 2024-05-02_13.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [297/498] | 2024-05-02_14.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [298/498] | 2024-05-02_15.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [299/498] | 2024-05-02_16.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [300/498] | 2024-05-02_17.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [301/498] | 2024-05-02_18.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [302/498] | 2024-05-02_19.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [303/498] | 2024-05-02_20.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [304/498] | 2024-05-02_21.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [305/498] | 2024-05-02_22.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [306/498] | 2024-05-02_23.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [307/498] | 2024-05-03_00.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [308/498] | 2024-05-03_01.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [309/498] | 2024-05-03_02.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [310/498] | 2024-05-03_03.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [311/498] | 2024-05-03_04.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [312/498] | 2024-05-03_05.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [313/498] | 2024-05-03_06.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [314/498] | 2024-05-03_07.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+           INFO     [315/498] | 2024-05-03_08.json | tipo=skipped | válidos=0 | 
+                    inseridos=0 | (0ms)                                         
+[13:21:59] INFO     [316/498] | 2024-05-03_09.json | tipo=treino |              
+                    válidos=542,404 | inseridos=542,404 | (5705ms) | [WARN: 7   
+                    inválidos]                                                  
+[13:22:04] INFO     [317/498] | 2024-05-03_10.json | tipo=treino |              
+                    válidos=525,608 | inseridos=525,608 | (5386ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:22:09] INFO     [318/498] | 2024-05-03_11.json | tipo=treino |              
+                    válidos=520,286 | inseridos=520,286 | (5376ms) | [WARN: 3   
+                    inválidos]                                                  
+[13:22:15] INFO     [319/498] | 2024-05-03_12.json | tipo=treino |              
+                    válidos=510,055 | inseridos=510,055 | (5531ms) | [WARN: 51  
+                    inválidos]                                                  
+[13:22:21] INFO     [320/498] | 2024-05-03_13.json | tipo=treino |              
+                    válidos=497,128 | inseridos=497,128 | (6368ms) | [WARN: 55  
+                    inválidos]                                                  
+[13:22:29] INFO     [321/498] | 2024-05-03_14.json | tipo=treino |              
+                    válidos=499,494 | inseridos=499,494 | (7959ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:22:38] INFO     [322/498] | 2024-05-03_15.json | tipo=treino |              
+                    válidos=505,487 | inseridos=505,487 | (8931ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:22:44] INFO     [323/498] | 2024-05-03_16.json | tipo=treino |              
+                    válidos=514,358 | inseridos=514,358 | (5491ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:22:52] INFO     [324/498] | 2024-05-03_17.json | tipo=treino |              
+                    válidos=515,333 | inseridos=515,333 | (8256ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:23:00] INFO     [325/498] | 2024-05-03_18.json | tipo=treino |              
+                    válidos=521,049 | inseridos=521,049 | (7997ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:23:12] INFO     [326/498] | 2024-05-03_19.json | tipo=treino |              
+                    válidos=522,596 | inseridos=522,596 | (11937ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:23:18] INFO     [327/498] | 2024-05-03_20.json | tipo=treino |              
+                    válidos=512,205 | inseridos=512,205 | (5796ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:23:29] INFO     [328/498] | 2024-05-03_21.json | tipo=treino |              
+                    válidos=503,102 | inseridos=503,102 | (11121ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:23:37] INFO     [329/498] | 2024-05-03_22.json | tipo=treino |              
+                    válidos=453,316 | inseridos=453,316 | (8069ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:23:44] INFO     [330/498] | 2024-05-03_23.json | tipo=treino |              
+                    válidos=379,602 | inseridos=379,602 | (7554ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:23:46] INFO     [331/498] | 2024-05-04_00.json | tipo=treino |              
+                    válidos=179,538 | inseridos=179,538 | (2017ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:23:49] INFO     [332/498] | 2024-05-04_01.json | tipo=treino |              
+                    válidos=182,583 | inseridos=182,583 | (2101ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:23:50] INFO     [333/498] | 2024-05-04_02.json | tipo=treino |              
+                    válidos=115,493 | inseridos=115,493 | (1315ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:23:51] INFO     [334/498] | 2024-05-04_03.json | tipo=treino |              
+                    válidos=102,011 | inseridos=102,011 | (1159ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:23:52] INFO     [335/498] | 2024-05-04_04.json | tipo=treino |              
+                    válidos=113,118 | inseridos=113,118 | (1320ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:23:55] INFO     [336/498] | 2024-05-04_05.json | tipo=treino |              
+                    válidos=183,836 | inseridos=183,836 | (2735ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:24:00] INFO     [337/498] | 2024-05-04_06.json | tipo=treino |              
+                    válidos=288,194 | inseridos=288,194 | (4801ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:24:04] INFO     [338/498] | 2024-05-04_07.json | tipo=treino |              
+                    válidos=351,392 | inseridos=351,392 | (4223ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:24:11] INFO     [339/498] | 2024-05-04_08.json | tipo=treino |              
+                    válidos=374,463 | inseridos=374,463 | (7175ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:24:19] INFO     [340/498] | 2024-05-04_09.json | tipo=treino |              
+                    válidos=383,787 | inseridos=383,787 | (7876ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:24:25] INFO     [341/498] | 2024-05-04_10.json | tipo=treino |              
+                    válidos=385,149 | inseridos=385,149 | (5559ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:24:30] INFO     [342/498] | 2024-05-04_11.json | tipo=treino |              
+                    válidos=387,325 | inseridos=387,325 | (5385ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:24:38] INFO     [343/498] | 2024-05-04_12.json | tipo=treino |              
+                    válidos=392,778 | inseridos=392,778 | (8289ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:24:45] INFO     [344/498] | 2024-05-04_13.json | tipo=treino |              
+                    válidos=391,307 | inseridos=391,307 | (7080ms) | [WARN: 3   
+                    inválidos]                                                  
+[13:24:51] INFO     [345/498] | 2024-05-04_14.json | tipo=treino |              
+                    válidos=386,719 | inseridos=386,719 | (5295ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:24:58] INFO     [346/498] | 2024-05-04_15.json | tipo=treino |              
+                    válidos=377,799 | inseridos=377,799 | (7654ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:03] INFO     [347/498] | 2024-05-04_16.json | tipo=treino |              
+                    válidos=372,154 | inseridos=372,154 | (4615ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:11] INFO     [348/498] | 2024-05-04_17.json | tipo=treino |              
+                    válidos=367,393 | inseridos=367,393 | (7502ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:18] INFO     [349/498] | 2024-05-04_18.json | tipo=treino |              
+                    válidos=366,328 | inseridos=366,328 | (7501ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:27] INFO     [350/498] | 2024-05-04_19.json | tipo=treino |              
+                    válidos=369,146 | inseridos=369,146 | (9106ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:32] INFO     [351/498] | 2024-05-04_20.json | tipo=treino |              
+                    válidos=363,568 | inseridos=363,568 | (4650ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:36] INFO     [352/498] | 2024-05-04_21.json | tipo=treino |              
+                    válidos=350,435 | inseridos=350,435 | (3707ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:39] INFO     [353/498] | 2024-05-04_22.json | tipo=treino |              
+                    válidos=302,773 | inseridos=302,773 | (3127ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:44] INFO     [354/498] | 2024-05-04_23.json | tipo=treino |              
+                    válidos=240,895 | inseridos=240,895 | (4950ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:45] INFO     [355/498] | 2024-05-05_00.json | tipo=treino |              
+                    válidos=119,042 | inseridos=119,042 | (1195ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:48] INFO     [356/498] | 2024-05-05_01.json | tipo=treino |              
+                    válidos=134,957 | inseridos=134,957 | (2780ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:49] INFO     [357/498] | 2024-05-05_02.json | tipo=treino |              
+                    válidos=111,296 | inseridos=111,296 | (1834ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:53] INFO     [358/498] | 2024-05-05_03.json | tipo=treino |              
+                    válidos=107,532 | inseridos=107,532 | (3397ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:54] INFO     [359/498] | 2024-05-05_04.json | tipo=treino |              
+                    válidos=114,572 | inseridos=114,572 | (1200ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:56] INFO     [360/498] | 2024-05-05_05.json | tipo=treino |              
+                    válidos=153,448 | inseridos=153,448 | (1610ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:25:58] INFO     [361/498] | 2024-05-05_06.json | tipo=treino |              
+                    válidos=215,582 | inseridos=215,582 | (2382ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:01] INFO     [362/498] | 2024-05-05_07.json | tipo=treino |              
+                    válidos=258,609 | inseridos=258,609 | (2653ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:05] INFO     [363/498] | 2024-05-05_08.json | tipo=treino |              
+                    válidos=271,246 | inseridos=271,246 | (4503ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:12] INFO     [364/498] | 2024-05-05_09.json | tipo=treino |              
+                    válidos=272,512 | inseridos=272,512 | (6387ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:16] INFO     [365/498] | 2024-05-05_10.json | tipo=treino |              
+                    válidos=268,646 | inseridos=268,646 | (4197ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:19] INFO     [366/498] | 2024-05-05_11.json | tipo=treino |              
+                    válidos=267,180 | inseridos=267,180 | (3546ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:25] INFO     [367/498] | 2024-05-05_12.json | tipo=treino |              
+                    válidos=266,669 | inseridos=266,669 | (5499ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:27] INFO     [368/498] | 2024-05-05_13.json | tipo=treino |              
+                    válidos=260,136 | inseridos=260,136 | (2692ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:32] INFO     [369/498] | 2024-05-05_14.json | tipo=treino |              
+                    válidos=262,217 | inseridos=262,217 | (4297ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:36] INFO     [370/498] | 2024-05-05_15.json | tipo=treino |              
+                    válidos=261,916 | inseridos=261,916 | (4088ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:42] INFO     [371/498] | 2024-05-05_16.json | tipo=treino |              
+                    válidos=259,618 | inseridos=259,618 | (6518ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:47] INFO     [372/498] | 2024-05-05_17.json | tipo=treino |              
+                    válidos=258,741 | inseridos=258,741 | (4157ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:51] INFO     [373/498] | 2024-05-05_18.json | tipo=treino |              
+                    válidos=254,604 | inseridos=254,604 | (4013ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:26:56] INFO     [374/498] | 2024-05-05_19.json | tipo=treino |              
+                    válidos=256,443 | inseridos=256,443 | (5643ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:27:00] INFO     [375/498] | 2024-05-05_20.json | tipo=treino |              
+                    válidos=252,813 | inseridos=252,813 | (3996ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:27:03] INFO     [376/498] | 2024-05-05_21.json | tipo=treino |              
+                    válidos=231,540 | inseridos=231,540 | (2453ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:27:05] INFO     [377/498] | 2024-05-05_22.json | tipo=treino |              
+                    válidos=191,743 | inseridos=191,743 | (2713ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:27:07] INFO     [378/498] | 2024-05-05_23.json | tipo=treino |              
+                    válidos=160,647 | inseridos=160,647 | (1684ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:27:13] INFO     [379/498] | 2024-05-06_00.json | tipo=treino |              
+                    válidos=246,030 | inseridos=246,030 | (5736ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:27:14] INFO     [380/498] | 2024-05-06_01.json | tipo=treino |              
+                    válidos=79,687 | inseridos=79,687 | (856ms) | [WARN: 2      
+                    inválidos]                                                  
+           INFO     [381/498] | 2024-05-06_02.json | tipo=treino |              
+                    válidos=67,673 | inseridos=67,673 | (724ms) | [WARN: 2      
+                    inválidos]                                                  
+[13:27:15] INFO     [382/498] | 2024-05-06_03.json | tipo=treino |              
+                    válidos=79,625 | inseridos=79,625 | (905ms) | [WARN: 2      
+                    inválidos]                                                  
+[13:27:17] INFO     [383/498] | 2024-05-06_04.json | tipo=treino |              
+                    válidos=136,656 | inseridos=136,656 | (1421ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:27:20] INFO     [384/498] | 2024-05-06_05.json | tipo=treino |              
+                    válidos=282,188 | inseridos=282,188 | (2973ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:27:31] INFO     [385/498] | 2024-05-06_06.json | tipo=treino |              
+                    válidos=448,554 | inseridos=448,554 | (11401ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:27:39] INFO     [386/498] | 2024-05-06_07.json | tipo=treino |              
+                    válidos=523,699 | inseridos=523,699 | (7476ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:27:44] INFO     [387/498] | 2024-05-06_08.json | tipo=treino |              
+                    válidos=537,133 | inseridos=537,133 | (5636ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:27:50] INFO     [388/498] | 2024-05-06_09.json | tipo=treino |              
+                    válidos=547,453 | inseridos=547,453 | (5732ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:28:01] INFO     [389/498] | 2024-05-06_10.json | tipo=treino |              
+                    válidos=532,829 | inseridos=532,829 | (11154ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:28:07] INFO     [390/498] | 2024-05-06_11.json | tipo=treino |              
+                    válidos=520,599 | inseridos=520,599 | (6329ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:28:17] INFO     [391/498] | 2024-05-06_12.json | tipo=treino |              
+                    válidos=511,219 | inseridos=511,219 | (9827ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:28:22] INFO     [392/498] | 2024-05-06_13.json | tipo=treino |              
+                    válidos=496,593 | inseridos=496,593 | (5139ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:28:32] INFO     [393/498] | 2024-05-06_14.json | tipo=treino |              
+                    válidos=500,255 | inseridos=500,255 | (9421ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:28:41] INFO     [394/498] | 2024-05-06_15.json | tipo=treino |              
+                    válidos=499,002 | inseridos=499,002 | (8875ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:28:47] INFO     [395/498] | 2024-05-06_16.json | tipo=treino |              
+                    válidos=506,929 | inseridos=506,929 | (6467ms) | [WARN: 5   
+                    inválidos]                                                  
+[13:28:57] INFO     [396/498] | 2024-05-06_17.json | tipo=treino |              
+                    válidos=512,964 | inseridos=512,964 | (10178ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:29:03] INFO     [397/498] | 2024-05-06_18.json | tipo=treino |              
+                    válidos=513,618 | inseridos=513,618 | (5356ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:09] INFO     [398/498] | 2024-05-06_19.json | tipo=treino |              
+                    válidos=507,316 | inseridos=507,316 | (6005ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:18] INFO     [399/498] | 2024-05-06_20.json | tipo=treino |              
+                    válidos=501,805 | inseridos=501,805 | (9112ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:23] INFO     [400/498] | 2024-05-06_21.json | tipo=treino |              
+                    válidos=482,062 | inseridos=482,062 | (5054ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:28] INFO     [401/498] | 2024-05-06_22.json | tipo=treino |              
+                    válidos=417,930 | inseridos=417,930 | (4874ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:32] INFO     [402/498] | 2024-05-06_23.json | tipo=treino |              
+                    válidos=336,440 | inseridos=336,440 | (4309ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:35] INFO     [403/498] | 2024-05-07_00.json | tipo=treino |              
+                    válidos=266,553 | inseridos=266,553 | (2662ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:36] INFO     [404/498] | 2024-05-07_01.json | tipo=treino |              
+                    válidos=155,855 | inseridos=155,855 | (1600ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:37] INFO     [405/498] | 2024-05-07_02.json | tipo=treino |              
+                    válidos=107,968 | inseridos=107,968 | (1099ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:40] INFO     [406/498] | 2024-05-07_03.json | tipo=treino |              
+                    válidos=108,546 | inseridos=108,546 | (2758ms) | [WARN: 3   
+                    inválidos]                                                  
+[13:29:42] INFO     [407/498] | 2024-05-07_04.json | tipo=treino |              
+                    válidos=152,362 | inseridos=152,362 | (1538ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:47] INFO     [408/498] | 2024-05-07_05.json | tipo=treino |              
+                    válidos=288,035 | inseridos=288,035 | (5177ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:29:51] INFO     [409/498] | 2024-05-07_06.json | tipo=treino |              
+                    válidos=445,718 | inseridos=445,718 | (4548ms) | [WARN: 8   
+                    inválidos]                                                  
+[13:29:59] INFO     [410/498] | 2024-05-07_07.json | tipo=treino |              
+                    válidos=520,125 | inseridos=520,125 | (7544ms) | [WARN: 86  
+                    inválidos]                                                  
+[13:30:09] INFO     [411/498] | 2024-05-07_08.json | tipo=treino |              
+                    válidos=539,103 | inseridos=539,103 | (9951ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:30:14] INFO     [412/498] | 2024-05-07_09.json | tipo=treino |              
+                    válidos=546,452 | inseridos=546,452 | (5457ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:30:20] INFO     [413/498] | 2024-05-07_10.json | tipo=treino |              
+                    válidos=532,207 | inseridos=532,207 | (5341ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:30:27] INFO     [414/498] | 2024-05-07_11.json | tipo=treino |              
+                    válidos=529,935 | inseridos=529,935 | (7097ms) | [WARN: 38  
+                    inválidos]                                                  
+[13:30:34] INFO     [415/498] | 2024-05-07_12.json | tipo=treino |              
+                    válidos=518,696 | inseridos=518,696 | (7317ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:30:42] INFO     [416/498] | 2024-05-07_13.json | tipo=treino |              
+                    válidos=499,087 | inseridos=499,087 | (8305ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:30:48] INFO     [417/498] | 2024-05-07_14.json | tipo=treino |              
+                    válidos=503,577 | inseridos=503,577 | (5042ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:30:53] INFO     [418/498] | 2024-05-07_15.json | tipo=treino |              
+                    válidos=504,047 | inseridos=504,047 | (5241ms) | [WARN: 96  
+                    inválidos]                                                  
+[13:30:58] INFO     [419/498] | 2024-05-07_16.json | tipo=treino |              
+                    válidos=509,450 | inseridos=509,450 | (5458ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:31:08] INFO     [420/498] | 2024-05-07_17.json | tipo=treino |              
+                    válidos=516,324 | inseridos=516,324 | (9816ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:31:14] INFO     [421/498] | 2024-05-07_18.json | tipo=treino |              
+                    válidos=519,392 | inseridos=519,392 | (5508ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:31:24] INFO     [422/498] | 2024-05-07_19.json | tipo=treino |              
+                    válidos=511,439 | inseridos=511,439 | (10309ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:31:31] INFO     [423/498] | 2024-05-07_20.json | tipo=treino |              
+                    válidos=508,220 | inseridos=508,220 | (7179ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:31:36] INFO     [424/498] | 2024-05-07_21.json | tipo=treino |              
+                    válidos=491,843 | inseridos=491,843 | (5191ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:31:41] INFO     [425/498] | 2024-05-07_22.json | tipo=treino |              
+                    válidos=434,720 | inseridos=434,720 | (4497ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:31:48] INFO     [426/498] | 2024-05-07_23.json | tipo=treino |              
+                    válidos=360,784 | inseridos=360,784 | (7285ms) | [WARN: 3   
+                    inválidos]                                                  
+[13:31:52] INFO     [427/498] | 2024-05-08_00.json | tipo=treino |              
+                    válidos=275,277 | inseridos=275,277 | (4027ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:31:54] INFO     [428/498] | 2024-05-08_01.json | tipo=treino |              
+                    válidos=168,629 | inseridos=168,629 | (1810ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:31:55] INFO     [429/498] | 2024-05-08_02.json | tipo=treino |              
+                    válidos=109,996 | inseridos=109,996 | (1183ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:31:56] INFO     [430/498] | 2024-05-08_03.json | tipo=treino |              
+                    válidos=106,502 | inseridos=106,502 | (1115ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:31:58] INFO     [431/498] | 2024-05-08_04.json | tipo=treino |              
+                    válidos=148,965 | inseridos=148,965 | (1534ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:32:01] INFO     [432/498] | 2024-05-08_05.json | tipo=treino |              
+                    válidos=283,246 | inseridos=283,246 | (3000ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:32:09] INFO     [433/498] | 2024-05-08_06.json | tipo=treino |              
+                    válidos=447,160 | inseridos=447,160 | (8721ms) | [WARN: 22  
+                    inválidos]                                                  
+[13:32:15] INFO     [434/498] | 2024-05-08_07.json | tipo=treino |              
+                    válidos=525,478 | inseridos=525,478 | (5615ms) | [WARN: 121 
+                    inválidos]                                                  
+[13:32:24] INFO     [435/498] | 2024-05-08_08.json | tipo=treino |              
+                    válidos=541,419 | inseridos=541,419 | (8630ms) | [WARN: 25  
+                    inválidos]                                                  
+[13:32:33] INFO     [436/498] | 2024-05-08_09.json | tipo=treino |              
+                    válidos=547,381 | inseridos=547,381 | (8978ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:32:39] INFO     [437/498] | 2024-05-08_10.json | tipo=treino |              
+                    válidos=534,552 | inseridos=534,552 | (5502ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:32:48] INFO     [438/498] | 2024-05-08_11.json | tipo=treino |              
+                    válidos=528,285 | inseridos=528,285 | (9648ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:32:57] INFO     [439/498] | 2024-05-08_12.json | tipo=treino |              
+                    válidos=518,078 | inseridos=518,078 | (8583ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:33:04] INFO     [440/498] | 2024-05-08_13.json | tipo=treino |              
+                    válidos=501,921 | inseridos=501,921 | (7018ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:33:10] INFO     [441/498] | 2024-05-08_14.json | tipo=treino |              
+                    válidos=502,734 | inseridos=502,734 | (5977ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:33:19] INFO     [442/498] | 2024-05-08_15.json | tipo=treino |              
+                    válidos=506,051 | inseridos=506,051 | (8676ms) | [WARN: 91  
+                    inválidos]                                                  
+[13:33:26] INFO     [443/498] | 2024-05-08_16.json | tipo=treino |              
+                    válidos=520,369 | inseridos=520,369 | (7611ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:33:34] INFO     [444/498] | 2024-05-08_17.json | tipo=treino |              
+                    válidos=525,572 | inseridos=525,572 | (7596ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:33:42] INFO     [445/498] | 2024-05-08_18.json | tipo=treino |              
+                    válidos=524,061 | inseridos=524,061 | (8295ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:33:48] INFO     [446/498] | 2024-05-08_19.json | tipo=treino |              
+                    válidos=516,293 | inseridos=516,293 | (6153ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:33:58] INFO     [447/498] | 2024-05-08_20.json | tipo=treino |              
+                    válidos=514,012 | inseridos=514,012 | (10061ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:34:04] INFO     [448/498] | 2024-05-08_21.json | tipo=treino |              
+                    válidos=500,342 | inseridos=500,342 | (5514ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:34:09] INFO     [449/498] | 2024-05-08_22.json | tipo=treino |              
+                    válidos=447,219 | inseridos=447,219 | (5361ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:34:15] INFO     [450/498] | 2024-05-08_23.json | tipo=treino |              
+                    válidos=374,894 | inseridos=374,894 | (6027ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:34:18] INFO     [451/498] | 2024-05-09_00.json | tipo=treino |              
+                    válidos=274,788 | inseridos=274,788 | (2803ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:34:22] INFO     [452/498] | 2024-05-09_01.json | tipo=treino |              
+                    válidos=180,338 | inseridos=180,338 | (3708ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:34:23] INFO     [453/498] | 2024-05-09_02.json | tipo=treino |              
+                    válidos=118,990 | inseridos=118,990 | (1448ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:34:24] INFO     [454/498] | 2024-05-09_03.json | tipo=treino |              
+                    válidos=113,653 | inseridos=113,653 | (1331ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:34:28] INFO     [455/498] | 2024-05-09_04.json | tipo=treino |              
+                    válidos=155,009 | inseridos=155,009 | (3314ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:34:31] INFO     [456/498] | 2024-05-09_05.json | tipo=treino |              
+                    válidos=285,074 | inseridos=285,074 | (3200ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:34:38] INFO     [457/498] | 2024-05-09_06.json | tipo=treino |              
+                    válidos=448,116 | inseridos=448,116 | (6677ms) | [WARN: 15  
+                    inválidos]                                                  
+[13:34:45] INFO     [458/498] | 2024-05-09_07.json | tipo=treino |              
+                    válidos=522,238 | inseridos=522,238 | (7206ms) | [WARN: 78  
+                    inválidos]                                                  
+[13:34:52] INFO     [459/498] | 2024-05-09_08.json | tipo=treino |              
+                    válidos=539,736 | inseridos=539,736 | (7557ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:35:02] INFO     [460/498] | 2024-05-09_09.json | tipo=treino |              
+                    válidos=546,405 | inseridos=546,405 | (10073ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:35:12] INFO     [461/498] | 2024-05-09_10.json | tipo=treino |              
+                    válidos=531,604 | inseridos=531,604 | (9971ms) | [WARN: 113 
+                    inválidos]                                                  
+[13:35:20] INFO     [462/498] | 2024-05-09_11.json | tipo=treino |              
+                    válidos=527,788 | inseridos=527,788 | (7866ms) | [WARN: 13  
+                    inválidos]                                                  
+[13:35:28] INFO     [463/498] | 2024-05-09_12.json | tipo=treino |              
+                    válidos=515,697 | inseridos=515,697 | (7285ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:35:35] INFO     [464/498] | 2024-05-09_13.json | tipo=treino |              
+                    válidos=501,591 | inseridos=501,591 | (7649ms) | [WARN: 70  
+                    inválidos]                                                  
+[13:35:44] INFO     [465/498] | 2024-05-09_14.json | tipo=treino |              
+                    válidos=503,977 | inseridos=503,977 | (9135ms) | [WARN: 124 
+                    inválidos]                                                  
+[13:35:50] INFO     [466/498] | 2024-05-09_15.json | tipo=treino |              
+                    válidos=503,439 | inseridos=503,439 | (5332ms) | [WARN: 86  
+                    inválidos]                                                  
+[13:35:57] INFO     [467/498] | 2024-05-09_16.json | tipo=treino |              
+                    válidos=518,404 | inseridos=518,404 | (6895ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:36:04] INFO     [468/498] | 2024-05-09_17.json | tipo=treino |              
+                    válidos=524,396 | inseridos=524,396 | (7132ms) | [WARN: 22  
+                    inválidos]                                                  
+[13:36:13] INFO     [469/498] | 2024-05-09_18.json | tipo=treino |              
+                    válidos=525,935 | inseridos=525,935 | (9676ms) | [WARN: 46  
+                    inválidos]                                                  
+[13:36:22] INFO     [470/498] | 2024-05-09_19.json | tipo=treino |              
+                    válidos=520,475 | inseridos=520,475 | (8256ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:36:29] INFO     [471/498] | 2024-05-09_20.json | tipo=treino |              
+                    válidos=520,664 | inseridos=520,664 | (7458ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:36:35] INFO     [472/498] | 2024-05-09_21.json | tipo=treino |              
+                    válidos=509,319 | inseridos=509,319 | (5689ms) | [WARN: 3   
+                    inválidos]                                                  
+[13:36:45] INFO     [473/498] | 2024-05-09_22.json | tipo=treino |              
+                    válidos=452,963 | inseridos=452,963 | (10263ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:36:51] INFO     [474/498] | 2024-05-09_23.json | tipo=treino |              
+                    válidos=372,741 | inseridos=372,741 | (5795ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:36:56] INFO     [475/498] | 2024-05-10_00.json | tipo=treino |              
+                    válidos=285,831 | inseridos=285,831 | (5386ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:36:58] INFO     [476/498] | 2024-05-10_01.json | tipo=treino |              
+                    válidos=175,345 | inseridos=175,345 | (1881ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:36:59] INFO     [477/498] | 2024-05-10_02.json | tipo=treino |              
+                    válidos=113,157 | inseridos=113,157 | (1254ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:37:04] INFO     [478/498] | 2024-05-10_03.json | tipo=treino |              
+                    válidos=108,944 | inseridos=108,944 | (4330ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:37:05] INFO     [479/498] | 2024-05-10_04.json | tipo=treino |              
+                    válidos=152,445 | inseridos=152,445 | (1702ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:37:12] INFO     [480/498] | 2024-05-10_05.json | tipo=treino |              
+                    válidos=287,924 | inseridos=287,924 | (6354ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:37:17] INFO     [481/498] | 2024-05-10_06.json | tipo=treino |              
+                    válidos=449,345 | inseridos=449,345 | (4988ms) | [WARN: 9   
+                    inválidos]                                                  
+[13:37:27] INFO     [482/498] | 2024-05-10_07.json | tipo=treino |              
+                    válidos=520,785 | inseridos=520,785 | (9742ms) | [WARN: 53  
+                    inválidos]                                                  
+[13:37:33] INFO     [483/498] | 2024-05-10_08.json | tipo=treino |              
+                    válidos=539,362 | inseridos=539,362 | (6464ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:37:41] INFO     [484/498] | 2024-05-10_09.json | tipo=treino |              
+                    válidos=542,189 | inseridos=542,189 | (7629ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:37:50] INFO     [485/498] | 2024-05-10_10.json | tipo=treino |              
+                    válidos=530,374 | inseridos=530,374 | (9364ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:37:58] INFO     [486/498] | 2024-05-10_11.json | tipo=treino |              
+                    válidos=526,467 | inseridos=526,467 | (7992ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:38:04] INFO     [487/498] | 2024-05-10_12.json | tipo=treino |              
+                    válidos=512,802 | inseridos=512,802 | (5675ms) | [WARN: 5   
+                    inválidos]                                                  
+[13:38:17] INFO     [488/498] | 2024-05-10_13.json | tipo=treino |              
+                    válidos=495,281 | inseridos=495,281 | (13713ms) | [WARN: 23 
+                    inválidos]                                                  
+[13:38:24] INFO     [489/498] | 2024-05-10_14.json | tipo=treino |              
+                    válidos=503,605 | inseridos=503,605 | (6296ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:38:33] INFO     [490/498] | 2024-05-10_15.json | tipo=treino |              
+                    válidos=507,331 | inseridos=507,331 | (8832ms) | [WARN: 76  
+                    inválidos]                                                  
+[13:38:39] INFO     [491/498] | 2024-05-10_16.json | tipo=treino |              
+                    válidos=507,991 | inseridos=507,991 | (6937ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:38:50] INFO     [492/498] | 2024-05-10_17.json | tipo=treino |              
+                    válidos=526,353 | inseridos=526,353 | (10366ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:38:59] INFO     [493/498] | 2024-05-10_18.json | tipo=treino |              
+                    válidos=523,181 | inseridos=523,181 | (9261ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:39:09] INFO     [494/498] | 2024-05-10_19.json | tipo=treino |              
+                    válidos=517,482 | inseridos=517,482 | (9674ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:39:16] INFO     [495/498] | 2024-05-10_20.json | tipo=treino |              
+                    válidos=518,427 | inseridos=518,427 | (7673ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:39:26] INFO     [496/498] | 2024-05-10_21.json | tipo=treino |              
+                    válidos=498,764 | inseridos=498,764 | (9921ms) | [WARN: 2   
+                    inválidos]                                                  
+[13:39:37] INFO     [497/498] | 2024-05-10_22.json | tipo=treino |              
+                    válidos=445,853 | inseridos=445,853 | (10609ms) | [WARN: 2  
+                    inválidos]                                                  
+[13:39:43] INFO     [498/498] | 2024-05-10_23.json | tipo=treino |              
+                    válidos=378,327 | inseridos=378,327 | (5832ms) | [WARN: 2   
+                    inválidos]                                                  
+  2024-05-10_23.json ━━━━━ 100% 498/… 0:17… 0:00… 65,735 reg/s  total=70,469,954
+                                                       
+                  Sumário da Ingestão                  
+╭──────────────────────────────────────┬──────────────╮
+│ Métrica                              │        Valor │
+├──────────────────────────────────────┼──────────────┤
+│ Arquivos processados                 │          498 │
+│ Arquivos com erros                   │          183 │
+│ ───────────────────────────────────  │ ──────────── │
+│ Registros lidos (total)              │   70,471,611 │
+│ Registros válidos                    │   70,469,954 │
+│ Registros inválidos                  │        1,657 │
+│ Registros pulados                    │      2110601 │
+│ ───────────────────────────────────  │ ──────────── │
+│ Registros inseridos (DB)             │   70,469,954 │
+│ Taxa de inserção                     │ 65,734 reg/s │
+│ ───────────────────────────────────  │ ──────────── │
+│ Tempo total                          │      0:17:52 │
+│ Taxa de aproveitamento               │       100.0% │
+╰──────────────────────────────────────┴──────────────╯
+
+Arquivos com problemas (10 amostras):
+  2024-05-03_09.json
+    → Row 63969 (B44666): fora do bounding box [-19.08116, -40.46884]
+    → Row 261341 (A29073): fora do bounding box [-15.93571, -48.29060]
+    → Row 304395 (A29073): fora do bounding box [-15.93608, -48.29048]
+  2024-05-03_10.json
+    → Row 63336 (B44666): fora do bounding box [-19.08119, -40.46880]
+    → Row 326479 (B44666): fora do bounding box [-19.08115, -40.46881]
+  2024-05-03_11.json
+    → Row 62603 (B44666): fora do bounding box [-19.08115, -40.46881]
+    → Row 273602 (A29073): fora do bounding box [-15.93573, -48.29057]
+    → Row 322572 (B44666): fora do bounding box [-19.08116, -40.46883]
+  2024-05-03_12.json
+    → Row 60220 (B44666): fora do bounding box [-19.08117, -40.46879]
+    → Row 307644 (B44666): fora do bounding box [-19.08114, -40.46885]
+    → Row 312041 (B44666): fora do bounding box [-19.08116, -40.46889]
+  2024-05-03_13.json
+    → Row 4533 (B44666): fora do bounding box [-19.06485, -40.47273]
+    → Row 8958 (B44666): fora do bounding box [-19.06502, -40.47603]
+    → Row 13348 (B44666): fora do bounding box [-19.06208, -40.47725]
+  2024-05-03_14.json
+    → Row 215166 (B44666): fora do bounding box [-19.08113, -40.46879]
+    → Row 465177 (B44666): fora do bounding box [-19.08115, -40.46877]
+  2024-05-03_15.json
+    → Row 216778 (B44666): fora do bounding box [-19.08113, -40.46881]
+    → Row 470168 (B44666): fora do bounding box [-19.08116, -40.46882]
+  2024-05-03_16.json
+    → Row 219752 (B44666): fora do bounding box [-19.08112, -40.46881]
+    → Row 477367 (B44666): fora do bounding box [-19.08117, -40.46880]
+  2024-05-03_17.json
+    → Row 221401 (B44666): fora do bounding box [-19.08114, -40.46880]
+    → Row 479334 (B44666): fora do bounding box [-19.08116, -40.46878]
+  2024-05-03_18.json
+    → Row 221014 (B44666): fora do bounding box [-19.08118, -40.46876]
+    → Row 484479 (B44666): fora do bounding box [-19.08113, -40.46881]
+
+✓ Ingestão concluída: 70,469,954 registros inseridos em 0:17:52
+

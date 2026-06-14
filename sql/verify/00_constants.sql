@@ -14,7 +14,24 @@
 \set HORA_FIM_OP           22
 \set SERVICO_NOTURNO_PCTG  0.30
 
+-- Corpus de evidência das regras temporais (spec 005 re-baseline).
+-- Baseline leakage-safe: apenas o conjunto de treino rotulado ('treino').
+-- Os scripts temporais usam:  WHERE tipo_arquivo IN (:DATASET_TEMPORAL)
+-- Para incluir o conjunto de teste, troque por:  '''treino'', ''testes sem resposta'''
+\set DATASET_TEMPORAL      '''treino'''
+
 -- R-13 GARAGEM (catalog amendment — source: docs/data-audit.md Seção 6.2, not the EDA notebook)
 \set GARAGEM_RAIO_M        200
 \set GARAGEM_DURACAO_MIN   30
 \set GARAGEM_FRAC_OFF      0.5
+
+-- Feature 006 (routes) — trajetos, pontos finais, sentido, modelo de velocidade.
+-- Espelha src/routes/config.py — mantenha em sincronia.
+\set TERMINAL_DWELL_MIN_S  600
+\set TERMINAL_DWELL_MAX_S  1800
+\set TERMINAL_RAIO_M       150
+\set TERMINAL_GRID_M       200
+\set ROTA_FRAC_BINS        200
+\set MIN_PONTOS_ROTA       200
+\set SEGMENTO_LEN_M        1000
+\set MIN_AMOSTRAS_SEG      30

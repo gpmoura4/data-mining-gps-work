@@ -14,13 +14,13 @@ WITH seq AS (
       LEAD(datahoraservidor) OVER w - datahoraservidor
     )) AS dt_s
   FROM gps.bus_tracking
-  WHERE tipo_arquivo IN ('full', 'sem_resposta')
+  WHERE tipo_arquivo IN (:DATASET_TEMPORAL)
   WINDOW w AS (PARTITION BY ordem ORDER BY datahoraservidor)
 )
 SELECT
     'R-09 VEL_IMPLICITA_IMPOSSIVEL' AS rule,
     COUNT(*) AS count,
-    '~1250619 expected' AS expected
+    '~3582270 expected (spec 005, treino)' AS expected
 FROM seq
 WHERE dt_s > 0
   AND (dist_m / dt_s) > :VEL_IMPLICITA_MS;

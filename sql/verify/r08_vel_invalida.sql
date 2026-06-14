@@ -6,6 +6,6 @@
 SELECT
     'R-08 VEL_INVALIDA' AS rule,
     COUNT(*) AS count,
-    '~38 expected' AS expected
+    '~137 expected (spec 005)' AS expected
 FROM gps.bus_tracking
 WHERE velocidade > :VEL_INVALIDA_KMH;

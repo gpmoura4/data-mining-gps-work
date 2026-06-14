@@ -12,12 +12,12 @@ WITH pings AS (
             NOT BETWEEN :HORA_INICIO_OP AND (:HORA_FIM_OP - 1)
     ) AS off_window
   FROM gps.bus_tracking
-  WHERE tipo_arquivo IN ('full', 'sem_resposta')
+  WHERE tipo_arquivo IN (:DATASET_TEMPORAL)
   GROUP BY ordem
 )
 SELECT
     'R-06 SERVICO_NOTURNO vehicles' AS rule,
     COUNT(*) AS vehicle_count,
-    '~448 ordens expected' AS expected
+    '~1728 ordens expected (spec 005, treino)' AS expected
 FROM pings
 WHERE off_window::float / total > :SERVICO_NOTURNO_PCTG;

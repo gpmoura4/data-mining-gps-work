@@ -131,7 +131,7 @@ Tabela particionada por `RANGE` na coluna `inserted_at` (mês de ingestão).
 | `datahoraservidor` | `TIMESTAMPTZ` | Timestamp de chegada no servidor |
 | `velocidade` | `SMALLINT` | Velocidade instantânea em km/h |
 | `arquivo_origem` | `VARCHAR(512)` | Arquivo JSON de origem |
-| `tipo_arquivo` | `VARCHAR(20)` | `full` \| `training` \| `sem_resposta` |
+| `tipo_arquivo` | `VARCHAR(20)` | `teste` \| `testes sem resposta` \| `treino` (derivado da subpasta de origem) |
 | `inserted_at` | `TIMESTAMPTZ` | Timestamp de ingestão (chave de partição) |
 
 **Partições existentes:**
@@ -152,7 +152,7 @@ Registra cada arquivo processado pela pipeline, permitindo **re-execução idemp
 | Coluna | Descrição |
 |---|---|
 | `arquivo_relativo` | Caminho relativo do arquivo (chave única) |
-| `tipo_arquivo` | Classificação do arquivo |
+| `tipo_arquivo` | Rótulo derivado da subpasta de origem (`teste` / `testes sem resposta` / `treino`) |
 | `registros_total` | Total de linhas lidas |
 | `registros_inseridos` | Linhas efetivamente inseridas |
 | `registros_invalidos` | Linhas rejeitadas (coordenada fora do bbox, JSON inválido etc.) |
@@ -339,17 +339,18 @@ ORDER BY dist_metros;
 ### Registros de uma linha por tipo de dataset
 
 ```sql
--- Substitua '474' pela linha desejada e ajuste o tipo_arquivo conforme necessário:
---   'full'         → dataset de teste completo (com timestamps e velocidade)
---   'sem_resposta' → dataset de teste sem gabarito
---   'training'     → dataset de treino (somente coordenadas, sem timestamps)
+-- Substitua '474' pela linha desejada e ajuste o tipo_arquivo conforme necessário.
+-- Rótulos derivados da subpasta de origem do dataset:
+--   'treino'              → dataset de treino completo (com timestamps e velocidade)
+--   'teste'               → conjunto-alvo de previsão (posição sem timestamp)
+--   'testes sem resposta' → teste sem gabarito (estrutura completa)
 
 SELECT id, ordem, linha, latitude, longitude, geom,
        datahora, datahoraenvio, datahoraservidor, velocidade,
        arquivo_origem, tipo_arquivo, inserted_at
 FROM gps.bus_tracking
 WHERE linha = '474'
-  AND tipo_arquivo = 'full'   -- altere para 'sem_resposta' ou 'training' conforme necessário
+  AND tipo_arquivo = 'treino'   -- altere para 'teste' ou 'testes sem resposta' conforme necessário
 ORDER BY datahoraservidor
 LIMIT 100;
 ```
